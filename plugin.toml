@@ -1,0 +1,17 @@
+[plugin]
+id = "se-assistant"
+name = "Space Engineers Assistant"
+version = "0.1.0"
+description = "AI tools to help with construction advice and error checking in Space Engineers. Provides suggestions based on build descriptions. Full in-game following requires a separate game integration mod."
+author = "dtqltvfy-byte"
+license = "MIT"
+target = ["244850"]
+
+[entry]
+command = "target/release/se_assistant"
+
+[capabilities]
+tools = true
+
+[permissions]
+# none needed for these tools
